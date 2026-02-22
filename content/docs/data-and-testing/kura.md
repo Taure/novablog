@@ -66,11 +66,11 @@ Add `kura` as a dependency and `rebar3_kura` as a project plugin in `rebar.confi
 {deps, [
     nova,
     {flatlog, "0.1.2"},
-    {kura, "~> 0.3"}
+    {kura, "~> 1.0"}
 ]}.
 
 {project_plugins, [
-    {rebar3_kura, "~> 0.3"},
+    {rebar3_kura, "~> 1.0"},
     erlfmt
 ]}.
 ```
@@ -224,7 +224,7 @@ A schema module implements the `kura_schema` behaviour with three callbacks:
 - `primary_key/0` — the primary key field
 - `fields/0` — a list of `#kura_field{}` records defining columns
 
-Common field types: `id`, `string`, `text`, `integer`, `float`, `boolean`, `utc_datetime`, `date`.
+Common field types: `id`, `string`, `text`, `integer`, `float`, `boolean`, `utc_datetime`, `date`, `uuid`, `jsonb`, `{array, Type}`, `{enum, [Values]}`.
 
 ### Automatic migrations
 
